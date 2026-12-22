@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: tespy
-  version: "0.12.2"
+  version: "0.12.4"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/${{ name[0] }}/${{ name }}/tespy-${{ version }}.tar.gz
-  sha256: 854741a17ee05f7a4c1b858172ba2199d0a0891a45c2620e774251844ff0ca50
+  sha256: 407013dd2c4e9714c95e9177e5473fed604e5ee573caabdada0124b3d46cabeb
 
 build:
   number: 0
